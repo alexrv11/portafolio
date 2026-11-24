@@ -1,4 +1,4 @@
-import nodemailer from "nodemailer";
+import { Resend } from "resend";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import About from "./about";
@@ -62,25 +62,17 @@ export async function action({ request }: Route.ActionArgs) {
   }
 
   try {
-    const transporter = nodemailer.createTransport({
-      host: "smtp.gmail.com",
-      port: 587,
-      secure: false,
-      auth: {
-        user: process.env.GMAIL_USER,
-        pass: process.env.GMAIL_APP_PASSWORD,
-      },
-    });
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
-    await transporter.sendMail({
-      from: `"Portfolio Contact" <${process.env.GMAIL_USER}>`,
-      to: process.env.GMAIL_USER,
+    const { error } = await resend.emails.send({
+      from: process.env.RESEND_FROM_EMAIL!,
+      to: [process.env.CONTACT_EMAIL!],
       replyTo: email,
       subject: `New message from ${name}`,
       text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
       html: `
         <div style="font-family:sans-serif;max-width:600px">
-          <h2 style="color:#312450">New portfolio message</h2>
+          <h2 style="color:#E8622A">New portfolio message</h2>
           <p><strong>Name:</strong> ${name}</p>
           <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
           <hr style="border:none;border-top:1px solid #eee;margin:16px 0"/>
@@ -88,6 +80,8 @@ export async function action({ request }: Route.ActionArgs) {
         </div>
       `,
     });
+
+    if (error) throw error;
 
     return { ok: true };
   } catch (err) {

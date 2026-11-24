@@ -260,7 +260,7 @@ export const NavBar = () => {
               Building products that scale © {new Date().getFullYear()}
             </span>
             <span className="text-xs" style={{ color: "var(--color-text-muted)" }}>
-              alex.rv11@gmail.com
+              alex@ventulab.com
             </span>
           </div>
         </div>

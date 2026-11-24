@@ -3,7 +3,7 @@
 **Title:** Senior Backend Engineer
 **Location:** Buenos Aires, Argentina
 **Phone:** (+54) 911-34034426
-**Email:** alex.rv11@gmail.com
+**Email:** alex@ventulab.com
 **GitHub:** github.com/alexrv11
 **Website:** alex.ventulab.com
 **Languages:** Spanish (Native), English (Advanced — C1)
@@ -126,7 +126,7 @@ Covered the Well-Architected Framework, VPC, Route 53, EC2, ECS, Lambda, API Gat
 
 ## Contact & Availability
 
-- **Email:** alex.rv11@gmail.com
+- **Email:** alex@ventulab.com
 - **Phone:** (+54) 911-34034426
 - **LinkedIn:** linkedin.com/in/alexventuraq
 - **GitHub:** github.com/alexrv11

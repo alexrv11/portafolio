@@ -24,8 +24,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Email",
-    value: "alex.rv11@gmail.com",
-    href: "mailto:alex.rv11@gmail.com",
+    value: "alex@ventulab.com",
+    href: "mailto:alex@ventulab.com",
   },
   {
     icon: (

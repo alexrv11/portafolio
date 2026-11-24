@@ -36,7 +36,7 @@ const jsonLd = {
   jobTitle: "Senior Software Engineer",
   description:
     "Senior Software Engineer with 14+ years building scalable systems for fintech and gaming. Expert in Golang, TypeScript, React, Node.js, and AWS. Open to remote opportunities worldwide.",
-  email: "mailto:alex.rv11@gmail.com",
+  email: "mailto:alex@ventulab.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Buenos Aires",

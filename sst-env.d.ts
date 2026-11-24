@@ -2,9 +2,22 @@
 /* tslint:disable */
 /* eslint-disable */
 /* deno-fmt-ignore-file */
+/* biome-ignore-all lint: auto-generated */
 
 declare module "sst" {
   export interface Resource {
+    "CONTACT_EMAIL": {
+      "type": "sst.sst.Secret"
+      "value": string
+    }
+    "RESEND_API_KEY": {
+      "type": "sst.sst.Secret"
+      "value": string
+    }
+    "RESEND_FROM_EMAIL": {
+      "type": "sst.sst.Secret"
+      "value": string
+    }
     "portafolio-ventulab": {
       "type": "sst.aws.React"
       "url": string

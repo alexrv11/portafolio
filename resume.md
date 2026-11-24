@@ -1,7 +1,7 @@
 # Alex Ventura Quiroz — Résumé
 
 **Location:** Buenos Aires, Argentina
-**Email:** alex.rv11@gmail.com
+**Email:** alex@ventulab.com
 **Phone:** (+54) 911 3403 4426
 **GitHub:** github.com/alexrv11
 **Website:** alex.ventulab.com
@@ -189,7 +189,7 @@ Topics: Well-Architected Framework, VPC, Route 53, EC2, ECS, Lambda, API Gateway
 
 ## Contact & Availability
 
-- **Email:** alex.rv11@gmail.com
+- **Email:** alex@ventulab.com
 - **Phone:** (+54) 911 3403 4426
 - **LinkedIn:** linkedin.com/in/alexventuraq
 - **GitHub:** github.com/alexrv11

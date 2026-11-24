@@ -135,7 +135,7 @@ export default $config({
   },
   async run() {
     const modelId   = new sst.Secret("BEDROCK_MODEL_ID");   // e.g. anthropic.claude-3-5-haiku-20241022-v1:0
-    const contactTo = new sst.Secret("CONTACT_EMAIL");      // alex.rv11@gmail.com
+    const contactTo = new sst.Secret("CONTACT_EMAIL");      // alex@ventulab.com
     const sesFrom   = new sst.Secret("SES_FROM_EMAIL");     // no-reply@ventulab.com (verified in SES)
 
     const chatFn = new sst.aws.Function("ChatFn", {
@@ -563,7 +563,7 @@ new aws.budgets.Budget("AgentBudget", {
     threshold: 80,
     thresholdType: "PERCENTAGE",
     notificationType: "ACTUAL",
-    subscriberEmailAddresses: ["alex.rv11@gmail.com"],
+    subscriberEmailAddresses: ["alex@ventulab.com"],
   }],
 });
 ```
@@ -737,7 +737,7 @@ npx sst dev          # starts local Lambda emulation + live API URL
 ```bash
 # First time — set secrets
 npx sst secret set BEDROCK_MODEL_ID "anthropic.claude-3-5-haiku-20241022-v1:0" --stage production
-npx sst secret set CONTACT_EMAIL    "alex.rv11@gmail.com"                       --stage production
+npx sst secret set CONTACT_EMAIL    "alex@ventulab.com"                       --stage production
 npx sst secret set SES_FROM_EMAIL   "no-reply@ventulab.com"                     --stage production
 
 # Deploy

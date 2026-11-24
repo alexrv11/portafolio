@@ -4,7 +4,7 @@
   font-type: "PT Serif",
   continue-header: "false",
   name: "Alex Ventura Quiroz",
-  address: "Buenos Aires, Argentina  ·  alex.rv11@gmail.com  ·  (+54) 911-3403-4426",
+  address: "Buenos Aires, Argentina  ·  alex@ventulab.com  ·  (+54) 911-3403-4426",
   lastupdated: "false",
   pagecount: "false",
   date: "2026",
@@ -86,11 +86,12 @@
 )
 
 #job(
-  position: "Senior Backend Engineer",
+  position: "Senior Backend Engineer And Technical Lead",
   institution: "Kambda — Contractor for GoodLeap",
   location: "Remote",
   date: "Nov 2021 – Nov 2024",
   description: [
+    - As a technical lead, I owned initiatives end to end: I was responsible for delivery, removing blockers, and coordinating with teammates and, for cross-company initiatives.
     - Led the modernization of a monolithic Node.js/GraphQL lending platform into a DDD-based microservices architecture, owning critical domains such as payments, event processing, and document automation, while adopting serverless solutions for customer settings, loan options, and personalized offers.
     - Built Stripe integrations with webhook-driven notifications service with nestjs and real-time WebSocket delivery.
     - Implemented Kafka/EventBridge pipelines and a DynamoDB→OpenSearch CDC pipeline.

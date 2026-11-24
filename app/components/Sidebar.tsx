@@ -38,7 +38,7 @@ export default function Sidebar({ className }: SidebarProps) {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <div className="fixed top-0 left-0 h-full z-[2000]">
+    <>
       <motion.section
         id="sidebar"
         onMouseEnter={() => setIsHovering(true)}
