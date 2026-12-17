@@ -71,13 +71,18 @@
 }
 
 // Job title
-#let job(position: "", institution: "", location: "", date: "", description: "") = {
+#let job(position: "", company: "", location: "", date: "", stack: none, description: "") = {
   text(11pt, fill: subheadings-colour , weight: "semibold")[#position]
   h(1fr)
   text(11pt, style: "italic", fill: headings-colour , weight: "regular")[#location \ ]
-  text(11pt, style: "italic", fill: subheadings-colour , weight: "medium")[#institution]
+  text(11pt, style: "italic", fill: subheadings-colour , weight: "medium")[#company]
   h(1fr)
   text(11pt, style: "italic", fill: headings-colour , weight: "regular")[#date]
+  if stack != none {
+    v(1pt)
+    text(10pt, style: "italic", fill: date-colour)[#stack]
+    v(1pt)
+  }
   if description != [] or description != "" {
     text(11pt, fill: primary-colour, weight: "regular")[#description]
   }
@@ -204,7 +209,7 @@
     )
     mainbody
   } else {
-    set page(margin: (left: 1cm, right: 1cm, top: 0.7cm, bottom: 0.7cm))
+    set page(margin: (left: 1.25cm, right: 1.25cm, top: 1.25cm, bottom: 1cm))
     text(
       20pt,
       fill: primary-colour,

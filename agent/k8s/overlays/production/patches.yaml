@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: chat-api
+spec:
+  template:
+    spec:
+      containers:
+        - name: chat-api
+          env:
+            - name: OLLAMA_URL
+              value: "http://ollama:11434"
+            - name: OLLAMA_MODEL
+              value: "llama3.1:8b"
+            - name: CORS_ORIGIN
+              value: "https://alex.ventulab.com"
+            - name: RESUME_PATH
+              value: "/etc/agent/resume.md"
+            - name: PORT
+              value: "8080"
+            - name: LOG_LEVEL
+              value: "info"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ollama
+spec:
+  template:
+    spec:
+      containers:
+        - name: ollama
+          resources:
+            requests:
+              memory: "4Gi"
+              cpu: "2"
+            limits:
+              memory: "10Gi"
+              cpu: "4"

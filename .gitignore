@@ -15,3 +15,7 @@ sst-env.d.ts
 .aider-desk
 .codestudio
 .commandcode
+
+# Go agent
+agent/agent
+agent/*.exe

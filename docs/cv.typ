@@ -4,7 +4,7 @@
   font-type: "PT Serif",
   continue-header: "false",
   name: "Alex Ventura Quiroz",
-  address: "Buenos Aires, Argentina  ·  alex@ventulab.com  ·  (+54) 911-3403-4426",
+  address: "Buenos Aires, Argentina  ·  alex.ventura.quiroz@gmail.com  ·  (+54) 911-3403-4426",
   lastupdated: "false",
   pagecount: "false",
   date: "2026",
@@ -24,44 +24,31 @@
 
 #section("Summary")
 #descript([
-  Senior Backend Engineer with 14+ years building large-scale cloud-native systems across fintech,
-  gaming, and marketplace platforms. Proficient in Go and Java; deep hands-on experience with AWS,
-  Kubernetes (EKS), Kafka, and PostgreSQL. Led platform engineering initiatives — monorepo architecture,
-  CI/CD pipelines with GitHub Actions and Terraform, observability with DataDog/New Relic — and built
-  AI-driven backend workflows to automate operational processes.
+  Senior Software Engineer with 14+ years of experience, including 8 years working with Go, specializing in backend engineering, distributed systems, and cloud-native architectures across fintech, e-commerce, and online gaming.
+
+  Extensive hands-on experience with Go, TypeScript, Node.js, AWS, Kubernetes, PostgreSQL, Redis, and Kafka, building high-volume transaction processing systems, event-driven microservices, payment integrations, and real-time platforms.
+
+  Experienced in technical leadership, platform modernization, infrastructure optimization, and end-to-end product development. Combines engineering expertise with a strong understanding of business objectives, financial systems, and operational efficiency.
+
+  Currently expanding hands-on experience in LLM integrations, AI-driven applications, and agentic architectures.
 ])
 #sectionsep
 
 // ─── SKILLS ─────────────────────────────────────────────────────────────────
 
 #section("Skills")
-#oneline-title-item(
-  title: "Languages",
-  content: "Go (Golang), TypeScript, JavaScript, Java, Solidity",
-)
-#oneline-title-item(
-  title: "Backend",
-  content: "Node.js, Express.js, GraphQL, gRPC, Spring Boot, Gin Gonic, Gorilla Mux, WebSockets",
-)
-#oneline-title-item(
-  title: "Cloud & Infra",
-  content: "AWS (EKS, EC2, Lambda, SQS, API Gateway, S3, CloudFront, Cognito, EventBridge), GCP (Cloud Run, GKE), Terraform, Kubernetes, Docker",
-)
-#oneline-title-item(
-  title: "CI/CD",
-  content: "GitHub Actions, GitLab CI, Monorepo architecture, Jenkins, TravisCI, Codecov, Maven, Gradle",
-)
-#oneline-title-item(
-  title: "Observability",
-  content: "DataDog, New Relic, Kibana, Opsgenie, SLA/SLO definition, distributed tracing",
-)
-#oneline-title-item(
-  title: "Data & Messaging",
-  content: "PostgreSQL, DynamoDB, MySQL, Redis, MongoDB, ElasticSearch, Oracle, Kafka, RabbitMQ, EventBridge",
-)
-#oneline-title-item(
-  title: "AI & Automation",
-  content: "LLM integration (OpenAI, Claude), AI-driven workflow automation, AWS Textract, Ollama",
+#table(
+  columns: (auto, 1fr),
+  inset: (x: 6pt, y: 4pt),
+  stroke: none,
+  align: (left, left),
+  text(10pt, weight: "bold")[Languages],        text(10pt)[Go (Golang), TypeScript, JavaScript, Java],
+  text(10pt, weight: "bold")[Backend],           text(10pt)[Node.js, Express.js, GraphQL, gRPC, Spring Boot, Gin Gonic, Gorilla Mux, WebSockets],
+  text(10pt, weight: "bold")[Cloud & Infra],     text(10pt)[AWS (EKS, EC2, Lambda, SQS, API Gateway, S3, CloudFront, Cognito, EventBridge), GCP (Cloud Run, GKE), Terraform, Kubernetes, Docker],
+  text(10pt, weight: "bold")[CI/CD],             text(10pt)[GitHub Actions, GitLab CI, Jenkins, TravisCI, Codecov, Maven, Gradle],
+  text(10pt, weight: "bold")[Observability],     text(10pt)[DataDog, New Relic, Prometheus, Kibana, Opsgenie, distributed tracing, SLOs],
+  text(10pt, weight: "bold")[Data & Messaging],  text(10pt)[PostgreSQL, DynamoDB, MySQL, Redis, MongoDB, ElasticSearch, Oracle, Kafka, RabbitMQ, EventBridge],
+  text(10pt, weight: "bold")[AI & Automation],   text(10pt)[OpenAI, Claude, Ollama, AWS Textract, Tesseract OCR],
 )
 #sectionsep
 
@@ -70,97 +57,85 @@
 #section("Experience")
 
 #job(
-  position: "Senior Backend Engineer",
-  institution: "Blaze — Virtual Casino",
+  position: "Open to Work — Studying & Building",
+  company: "Independent",
+  location: "Remote",
+  date: "Jul 2026 – Present",
+  description: [
+    - Available and actively looking for my next role. Using this time to sharpen skills, earn certifications, and build side projects.
+    - Built an AI chat assistant for my portfolio #link("https://alex.ventulab.com")[alex.ventulab.com]. Go REST API wrapping Ollama, deployed on a Kubernetes cluster (k3s). Includes rate limiting per IP, bot blocking, Prometheus metrics, OpenTelemetry tracing.
+    - Claude Foundations — completed: Platform 101, Claude Code 101, Claude Code in Action, Intro to MCP, Intro to Cowork.
+    - Claude Certified Architect – Foundations (Anthropic) — in progress.
+    - Google Cloud Professional Agentic Architect — in progress.
+    - AWS Solutions Architect – Associate — in progress.
+  ],
+)
+
+#job(
+  position: "Senior Product Software Engineer",
+  company: "Blaze — Online Gaming Platform",
   location: "Remote",
   date: "Dec 2024 – Jun 2026",
+  stack: "Go, TypeScript, Node.js, Reactjs, Nextjs, AWS EKS, Terraform, GitHub Actions, Kafka, PostgreSQL, Redis, DataDog, Docker, Drizzle ORM",
   description: [
-    - Architected monorepo + CI/CD pipelines (GitHub Actions, Terraform) to deploy services on EKS, standardising delivery across all backend teams.
-    - Built cryptocurrency payment infra from ethers.js MVP to Fireblocks for multi-currency support with enterprise-grade key management.
-    - Established observability standards (DataDog): SLOs and alert thresholds across payment and game services providers.
-    - Led Node.js-to-TypeScript modernization using Drizzle ORM, integrated third-party gaming providers, engineered scalable payment processing pipelines in Golang, and implemented KYC workflows for secure user onboarding and identity verification.
-    - Right-sized AWS/Kubernetes resources and tuned autoscaling — cut cloud costs by *30%* with no loss of headroom.
-    - Architected and developed a scalable, real-time WebSocket infrastructure using Golang and Redis Cluster, enabling distributed connection management, shared session state, and low-latency event delivery to gamers across multiple server instances.
-    - Improved the reliability and operational efficiency of background job processing by implementing configurable retry strategies, defining maximum retry limits, and strengthening failure handling. Established AWS CloudWatch log retention policies to optimize storage costs and improve observability.
+    - Set up a monorepo and CI/CD with GitHub Actions + Terraform — Docker builds, containerised tests, deploy to EKS. Every backend team now ships the same way.
+    - Started with an ethers.js MVP for Ethereum payments, then migrated to Fireblocks when we needed multi-currency support and proper key management.
+    - Set up DataDog with SLOs and alerting across payment and game services.
+    - Built real-time WebSocket features in React (chats, notifications, dashboards) and integrated REST APIs with React Query + server-side pagination.
+    - Migrated legacy JS codebase to TypeScript with Drizzle ORM. Integrated third-party game providers, built payment pipelines in Go, and added KYC workflows.
+    - Right-sized Kubernetes resource requests/limits and tuned autoscaling — cut cloud costs ~30%.
+    - Built a WebSocket infrastructure in Go + Redis Cluster for distributed connection management and low-latency event delivery across server instances.
+    - Added configurable retry strategies and failure handling to background jobs. Set up CloudWatch log retention to cut storage costs.
   ],
 )
 
 #job(
-  position: "Senior Backend Engineer And Technical Lead",
-  institution: "Kambda — Contractor for GoodLeap",
+  position: "Senior Software Engineer/Technical Lead",
+  company: "Kambda — Contractor for GoodLeap",
   location: "Remote",
   date: "Nov 2021 – Nov 2024",
+  stack: "Node.js, NestJS, ReactJS, TypeScript, GraphQL, AWS (Lambda, DynamoDB, SQS, Textract, SST), Kafka, EventBridge, PostgreSQL, OpenSearch, Stripe",
   description: [
-    - As a technical lead, I owned initiatives end to end: I was responsible for delivery, removing blockers, and coordinating with teammates and, for cross-company initiatives.
-    - Led the modernization of a monolithic Node.js/GraphQL lending platform into a DDD-based microservices architecture, owning critical domains such as payments, event processing, and document automation, while adopting serverless solutions for customer settings, loan options, and personalized offers.
-    - Built Stripe integrations with webhook-driven notifications service with nestjs and real-time WebSocket delivery.
-    - Implemented Kafka/EventBridge pipelines and a DynamoDB→OpenSearch CDC pipeline.
-    - Automated contract compliance with AWS Textract: extraction, normalisation, and validation against US state lending regulations.
-    - Optimized PostgreSQL schemas for loan origination and payment processing data, improving data organization and query efficiency. Leveraged AWS SST with TypeScript to design and deploy cost-efficient serverless services.
+    - Technical lead — owned initiatives end to end: delivery, unblocking the team, and coordinating cross-company efforts.
+    - Led the migration from a monolithic Node.js/GraphQL platform to domain-driven microservices — payments, event processing, document automation. Moved lower-traffic services to serverless (SST + TypeScript).
+    - Stripe payment integration with webhooks (NestJS) and real-time WebSocket delivery. Handled out-of-order and duplicate webhooks so payment state stayed correct.
+    - Kafka/EventBridge pipelines for service decoupling. CDC pipeline: DynamoDB writes streamed into OpenSearch for full-text search.
+    - Built an internal back-office app in React for managing provider configs and auditing change history on loan offers.
+    - Contract compliance pipeline with Textract — extracted and validated loan data against US state lending regulations. Replaced a manual review process.
+    - PostgreSQL schema design and query tuning for origination and payment data. Indexing, EXPLAIN analysis, partitioning high-growth tables.
   ],
 )
 
 #job(
-  position: "Senior Backend Developer",
-  institution: "Deviget — Contractor for HookArt (Virtual Gallery)",
+  position: "Senior Fullstack Developer",
+  company: "Deviget — Contractor for HookArt (Virtual Gallery)",
   location: "Remote",
   date: "Oct 2020 – Oct 2021",
+  stack: "Go, GraphQL, Solidity, ReactJS, ExpressJS, AWS EKS, RabbitMQ, Redis, Auth0, Dgraph, ElasticSearch, Docker",
   description: [
-    - Built core GraphQL API in Go with real-time subscriptions and Agora video streaming provider for virtual art exhibitions.
-    - Managed EKS infrastructure; dockerised full stack for local development.
-    - Deployed Solidity smart contracts for decentralised auctions; integrated WalletConnect + 2FA for Web3 auth.
-    - Migrated React SPA to SSR with ExpressJS/Razzle; used RabbitMQ and Redis for async messaging and sessions.
-    - Implemented passwordless authentication using Auth0, enabling secure and seamless user sign-in without traditional passwords.
-    - Developed seed and data hydration services to synchronize relational database records for artists, collectors, followers, and artwork with Dgraph and OpenSearch, enabling graph-based relationships and efficient search capabilities.
+    - GraphQL API in Go with real-time subscriptions. Integrated Agora for video calls in virtual art exhibitions.
+    - Ran the EKS infrastructure: deployments, service discovery, rolling releases. Dockerised the full stack for local dev.
+    - Solidity smart contracts on Ethereum for a decentralised auction system. WalletConnect + 2FA for Web3 auth.
+    - Migrated React SPA to SSR with ExpressJS/Razzle. RabbitMQ for async messaging, Redis for sessions.
+    - Passwordless auth with Auth0 (magic links).
+    - Data hydration services syncing relational records (artists, collectors, artwork) into Dgraph and OpenSearch for graph queries and search.
   ],
 )
 
 #job(
   position: "Software Developer",
-  institution: "Mercado Libre / Mercado Pago",
+  company: "Mercado Libre / Mercado Pago",
   location: "Buenos Aires, Argentina",
   date: "Aug 2018 – Sep 2020",
+  stack: "Go, Java, Gin Gonic, Spring Boot, BigQuery, Oracle, Redshift, S3, Datadog, PayPal API",
   description: [
-    - Built Go/Java data pipelines for merchant settlement: extracted from BigQuery/Oracle/Redshift, streamed to S3 — millions of transactions.
-    - Implemented a Go reverse proxy to handle high-traffic reporting load; defined and tracked SLAs for report delivery.
-    - Designed report delivery pipeline (email, SFTP, webhooks); developed a Java SDK adopted by other teams.
-    - Migrated applications from the Apache Grails framework to RESTful APIs built with Golang and the Gin-Gonic web framework.
-    - Integrated PayPal into Mercado Pago's payment checkout flow and enabled Mercado Pago as a payment option within PayPal's checkout process. Extended the payment reconciliation reporting system to support PayPal transactions, ensuring accurate transaction tracking and financial reconciliation across both payment platforms.
-    - Developed a subscription management service using Java and RESTful APIs, enabling users to subscribe to streaming platforms such as HBO, Paramount+, and Disney+
-    - Designed and implemented observability strategies using Datadog, establishing custom metrics, distributed tracing, and service-level indicators (SLIs) to define and monitor SLAs and SLOs, ensuring reliability and performance across merchant-facing services.
-  ],
-)
-
-#job(
-  position: "Backend Software Developer",
-  institution: "Globant — Contractor for JP Morgan Chase (Athena)",
-  location: "Buenos Aires, Argentina",
-  date: "Aug 2017 – Dec 2017",
-  description: [
-    - Developed a complete new payment workflow on the Athena trading platform.
-    - Extended SOA web services as internal REST APIs; automated document validation for account creation flows.
-  ],
-)
-
-#job(
-  position: "Core Engineer",
-  institution: "Jalasoft",
-  location: "Cochabamba, Bolivia",
-  date: "Jul 2014 – Jul 2017",
-  description: [
-    - Led the migration of a legacy C++ desktop accounting system to a modern web-based architecture using .NET, Spring Boot, and Angular, modernizing core business workflows and improving maintainability and scalability.
-    - Developed an open-source Gradle plugin for Salesforce to streamline local development and CI workflows.
-  ],
-)
-
-#job(
-  position: ".NET Developer",
-  institution: "IdeaSoft",
-  location: "Cochabamba, Bolivia",
-  date: "Sep 2012 – Apr 2014",
-  description: [
-    - Built financial reporting web applications with ASP.NET MVC 3, Razor, and DevExpress backed by SQL Server and Entity Framework.
-    - Built a testing framework for automated report comparison — data-quality regression testing on financial figures.
+    - Transaction data pipelines in Go and Java — extracted from BigQuery, Oracle, and Redshift, transformed, streamed to S3. Millions of transactions for merchants and integrators.
+    - Built a Go reverse proxy to handle traffic spikes on the reporting layer. Defined and tracked SLAs for report delivery.
+    - Report generation pipeline with delivery via email, SFTP, and webhooks. Also built a Java SDK for internal platform connectivity that other teams adopted.
+    - Migrated apps from Apache Grails to Go REST APIs with Gin.
+    - PayPal integration — added PayPal as a checkout option in Mercado Pago and vice versa. Extended the reconciliation system to cover PayPal transactions.
+    - Subscription service in Java for streaming platforms (HBO, Paramount+, Disney+).
+    - Observability with DataDog: custom metrics, distributed tracing, SLIs/SLOs across merchant-facing services.
   ],
 )
 
@@ -187,9 +162,25 @@
 )
 
 #education(
-  institution: "Linux Academy",
-  major: "AWS Certified Solutions Architect",
-  date: "Online",
+  institution: "Anthropic",
+  major: "Claude Certified — Claude Solutions Architect (in progress)",
+  date: "2026",
+  location: "",
+  description: "",
+)
+
+#education(
+  institution: "Amazon Web Services",
+  major: "AWS Solutions Architect (in progress)",
+  date: "2026",
+  location: "",
+  description: "",
+)
+
+#education(
+  institution: "Google Cloud",
+  major: "Professional Agentic Architect Certification (in progress)",
+  date: "2026",
   location: "",
   description: "",
 )

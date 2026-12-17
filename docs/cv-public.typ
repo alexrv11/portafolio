@@ -71,7 +71,7 @@
 
 #job(
   position: "Senior Backend Engineer",
-  institution: "Blaze — Virtual Casino",
+  institution: "Blaze — Gamming Company",
   location: "Remote",
   date: "Dec 2024 – Jun 2026",
   description: [

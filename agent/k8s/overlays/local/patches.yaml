@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: chat-api
+spec:
+  template:
+    spec:
+      containers:
+        - name: chat-api
+          env:
+            - name: OLLAMA_URL
+              value: "http://ollama:11434"
+            - name: OLLAMA_MODEL
+              value: "qwen2:7b"
+            - name: CORS_ORIGIN
+              value: "*"
+            - name: RESUME_PATH
+              value: "/etc/agent/resume.md"
+            - name: PORT
+              value: "8080"
+            - name: LOG_LEVEL
+              value: "debug"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ollama
+spec:
+  template:
+    spec:
+      containers:
+        - name: ollama
+          resources:
+            requests:
+              memory: "2Gi"
+              cpu: "1"
+            limits:
+              memory: "6Gi"
+              cpu: "2"

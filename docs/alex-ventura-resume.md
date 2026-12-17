@@ -40,7 +40,7 @@ Senior Backend Engineer with 14+ years of experience designing and operating lar
 
 ## Experience
 
-### Blaze — Virtual Casino
+### Blaze — Gamming Company
 **Senior Backend Engineer** | Dec 2024 – Jun 2026
 *Go, Node.js, TypeScript, AWS, Kubernetes*
 

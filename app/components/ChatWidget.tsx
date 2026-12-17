@@ -59,7 +59,8 @@ export default function ChatWidget() {
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    if (messages.length === 0) return;
+    bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }, [messages, loading]);
 
   async function send(text: string) {
@@ -157,13 +158,13 @@ export default function ChatWidget() {
             className="text-sm font-semibold leading-none"
             style={{ color: "var(--color-text)", fontFamily: "var(--font-display)" }}
           >
-            Ask Alex&apos;s AI
+            Ask Alex&apos;s AI Assistant
           </p>
           <p
             className="text-xs mt-0.5"
             style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)" }}
           >
-            Powered by Claude on Bedrock
+            Powered by Ollama (local LLM)
           </p>
         </div>
       </div>

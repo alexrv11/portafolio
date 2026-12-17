@@ -14,10 +14,17 @@ export default $config({
     const resendFrom  = new sst.Secret("RESEND_FROM_EMAIL");
     const contactTo   = new sst.Secret("CONTACT_EMAIL");
 
+    const agentApiUrl = $app.stage === "production"
+      ? "https://alex-agent.arcadc.com"
+      : "";
+
     new sst.aws.React("portafolio-ventulab", {
       domain: {
         name: "alex.ventulab.com",
         redirects: ["www.alex.ventulab.com"],
+      },
+      environment: {
+        VITE_AGENT_API_URL: agentApiUrl,
       },
       link: [resendApiKey, resendFrom, contactTo],
     });
