@@ -4,7 +4,7 @@
   font-type: "PT Serif",
   continue-header: "false",
   name: "Alex Ventura Quiroz",
-  address: "Buenos Aires, Argentina  ·  alex@ventulab.com  ·  (+54) 911-3403-4426",
+  address: "Cochabamba, Bolivia  ·  alex.ventura.quiroz@gmail.com  ·  (+591) 67455012",
   lastupdated: "false",
   pagecount: "false",
   date: "2026",
@@ -24,10 +24,13 @@
 
 #section("Resumen")
 #descript([
-  Ingeniero Backend Senior con más de 14 años de experiencia construyendo sistemas cloud-native a gran escala para plataformas de fintech, gaming y marketplaces.
-  Experto en Go y Java, con amplia experiencia práctica en AWS, Kubernetes (EKS), Kafka y PostgreSQL.
-  He liderado iniciativas de ingeniería de plataforma, incluyendo arquitectura monorepo, pipelines de CI/CD con GitHub Actions y Terraform, y observabilidad con Datadog y New Relic.
-  Actualmente enfocado en sistemas backend impulsados por IA: construyo flujos de trabajo y agentes con LLMs que automatizan procesos operativos, como verificación de cumplimiento contractual mediante AWS Textract.
+  Ingeniero de Software Senior con más de 14 años de experiencia, incluyendo 8 años trabajando con Go, especializado en ingeniería backend, sistemas distribuidos y arquitecturas cloud-native en fintech, e-commerce y gaming online.
+
+  Amplia experiencia práctica con Go, TypeScript, Node.js, AWS, Kubernetes, PostgreSQL, Redis y Kafka, construyendo sistemas de procesamiento de transacciones de alto volumen, microservicios event-driven, integraciones de pagos y plataformas en tiempo real.
+
+  Experiencia en liderazgo técnico, modernización de plataformas, optimización de infraestructura y desarrollo de productos end-to-end. Combina expertise en ingeniería con sólida comprensión de objetivos de negocio, sistemas financieros y eficiencia operativa.
+
+  Actualmente ampliando experiencia práctica en integraciones con LLMs, aplicaciones impulsadas por IA y arquitecturas de agentes.
 ])
 #sectionsep
 
@@ -39,13 +42,13 @@
   inset: (x: 6pt, y: 4pt),
   stroke: none,
   align: (left, left),
-  text(10pt, weight: "bold")[Lenguajes],           text(10pt)[Go (Golang), TypeScript, JavaScript, Java, Solidity],
+  text(10pt, weight: "bold")[Lenguajes],           text(10pt)[Go (Golang), TypeScript, JavaScript, Java],
   text(10pt, weight: "bold")[Backend],              text(10pt)[Node.js, Express.js, GraphQL, gRPC, Spring Boot, Gin Gonic, Gorilla Mux, WebSockets],
   text(10pt, weight: "bold")[Nube e Infra],         text(10pt)[AWS (EKS, EC2, Lambda, SQS, API Gateway, S3, CloudFront, Cognito, EventBridge), GCP (Cloud Run, GKE), Terraform, Kubernetes, Docker],
   text(10pt, weight: "bold")[CI/CD],                text(10pt)[GitHub Actions, GitLab CI, Arquitectura monorepo, Jenkins, TravisCI, Codecov, Maven, Gradle],
-  text(10pt, weight: "bold")[Observabilidad],       text(10pt)[DataDog, New Relic, Kibana, Opsgenie, Definición de SLA/SLO, rastreo distribuido],
+  text(10pt, weight: "bold")[Observabilidad],       text(10pt)[DataDog, New Relic, Prometheus, Kibana, Opsgenie, rastreo distribuido, SLOs],
   text(10pt, weight: "bold")[Datos y Mensajería],   text(10pt)[PostgreSQL, DynamoDB, MySQL, Redis, MongoDB, ElasticSearch, Oracle, Kafka, RabbitMQ, EventBridge],
-  text(10pt, weight: "bold")[IA y Automatización],  text(10pt)[Integración de LLMs (OpenAI, Claude), automatización de flujos con IA, AWS Textract, Ollama],
+  text(10pt, weight: "bold")[IA y Automatización],  text(10pt)[OpenAI, Claude, Ollama, AWS Textract, Tesseract OCR],
 )
 #sectionsep
 
@@ -54,34 +57,37 @@
 #section("Experiencia")
 
 #job(
-  position: "Desarrollo Profesional y Certificaciones",
+  position: "Disponible — Estudiando y Construyendo",
   company: "Independiente",
   location: "Remoto",
   date: "Jul 2026 – Presente",
   description: [
-    - Claude Foundations · Completado: Claude Platform 101, Claude Code 101, Claude Code in Action, Introduction to Model Context Protocol, Introduction to Claude Cowork.
-    - Claude Certified Architect – Foundations, Anthropic · En progreso. Cubre el diseño y construcción de sistemas de agentes de producción con Claude.
-    - Google Cloud Certified Professional Agentic Architect, Google Cloud · En progreso. Cubre el diseño y construcción de agentes de producción usando ADK y servicios de GCP.
-    - Certified Solutions Architect – Associate, Amazon Web Services · En progreso. Cubre arquitectura cloud escalable, segura y eficiente en costos.
+    - Disponible y buscando activamente mi próximo rol. Usando este tiempo para perfeccionar habilidades, obtener certificaciones y construir proyectos personales.
+    - Construí un asistente de chat con IA para mi portafolio #link("https://alex.ventulab.com")[alex.ventulab.com]. API REST en Go envolviendo Ollama, desplegada en un clúster Kubernetes (k3s). Incluye rate limiting por IP, bloqueo de bots, métricas Prometheus y trazabilidad OpenTelemetry.
+    - Claude Foundations — completado: Platform 101, Claude Code 101, Claude Code in Action, Intro to MCP, Intro to Cowork.
+    - Claude Certified Architect – Foundations (Anthropic) — en progreso.
+    - Google Cloud Professional Agentic Architect — en progreso.
+    - AWS Solutions Architect – Associate — en progreso.
   ],
 )
 
 #job(
-  position: "Ingeniero Backend Senior",
-  company: "Blaze — Casino Virtual",
+  position: "Ingeniero de Software Senior de Producto",
+  company: "Blaze — Plataforma de Gaming Online",
   location: "Remoto",
   date: "Dic 2024 – Jun 2026",
   stack: "Go, TypeScript, Node.js, Reactjs, Nextjs, AWS EKS, Terraform, GitHub Actions, Kafka, PostgreSQL, Redis, DataDog, Docker, Drizzle ORM",
   description: [
-    - Diseñé la arquitectura monorepo + pipelines de CI/CD (GitHub Actions, Terraform) para desplegar servicios en EKS, estandarizando la entrega en todos los equipos backend.
-    - Construí infraestructura de pagos con criptomonedas desde un MVP con ethers.js hasta Fireblocks para soporte multi-moneda con gestión de claves de nivel empresarial.
-    - Establecí estándares de observabilidad (DataDog): SLOs y umbrales de alerta en servicios de pagos y proveedores de juegos.
-    - Desarrollé funcionalidades en tiempo real con WebSockets en una aplicación ReactJS, lo que permitió actualizaciones en vivo para chats, notificaciones y dashboards.
-    - Integré APIs REST en una aplicación web ReactJS, implementando gestión de estado con React Query y paginación del lado del servidor para manejar grandes volúmenes de datos.
-    - Lideré la modernización de Node.js a TypeScript usando Drizzle ORM, integré proveedores de juegos de terceros, diseñé pipelines escalables de procesamiento de pagos en Golang e implementé flujos de KYC para onboarding seguro y verificación de identidad.
-    - Optimicé recursos de AWS/Kubernetes y ajusté el autoescalado — reduciendo costos de nube en un *30%* sin pérdida de capacidad.
-    - Diseñé y desarrollé una infraestructura WebSocket escalable en tiempo real usando Golang y Redis Cluster, con gestión distribuida de conexiones, estado de sesión compartido y entrega de eventos de baja latencia a jugadores en múltiples instancias de servidor.
-    - Mejoré la confiabilidad y eficiencia operativa del procesamiento de trabajos en segundo plano implementando estrategias de reintentos configurables, definiendo límites máximos de reintentos y fortaleciendo el manejo de fallos. Establecí políticas de retención de logs en AWS CloudWatch para optimizar costos de almacenamiento y mejorar la observabilidad.
+    - Configuré monorepo y CI/CD con GitHub Actions + Terraform — builds Docker, tests containerizados, deploy a EKS. Todos los equipos backend ahora despliegan de la misma forma.
+    - Comencé con un MVP en ethers.js para pagos con Ethereum, luego migré a Fireblocks cuando necesitamos soporte multi-moneda y gestión de claves adecuada.
+    - Configuré DataDog con SLOs y alertas en servicios de pagos y juegos.
+    - Construí funcionalidades en tiempo real con WebSocket en React (chats, notificaciones, dashboards) e integré APIs REST con React Query + paginación server-side.
+    - Migré codebase legacy JS a TypeScript y mejoré el flujo de validación de código.
+    - Integré proveedores de juegos de terceros, construí pipelines de pagos en Go y agregué flujos de KYC.
+    - Optimicé requests/limits de recursos en Kubernetes y ajusté autoescalado — reduciendo costos de nube ~30%.
+    - Construí infraestructura WebSocket en Go + Redis Cluster para gestión distribuida de conexiones y entrega de eventos de baja latencia entre instancias de servidor.
+    - Agregué estrategias de reintentos configurables y manejo de fallos a trabajos en segundo plano. Configuré retención de logs en CloudWatch para reducir costos de almacenamiento.
+    - Aproveché herramientas de codificación con IA (Claude Code) para acelerar la entrega de funcionalidades, generar boilerplate, escribir tests y realizar code reviews en el codebase de Go y TypeScript.
   ],
 )
 

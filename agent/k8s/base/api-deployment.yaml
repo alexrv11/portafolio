@@ -25,6 +25,8 @@ spec:
               value: "http://ollama:11434"
             - name: OLLAMA_MODEL
               value: "llama3.1:8b"
+            - name: ORCHESTRATOR_URL
+              value: "http://orchestrator:8000"
             - name: CORS_ORIGIN
               value: "https://alex.ventulab.com"
             - name: RESUME_PATH

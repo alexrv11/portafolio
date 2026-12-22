@@ -6,5 +6,10 @@ resources:
   - ollama-pvc.yaml
   - ollama-deployment.yaml
   - ollama-service.yaml
+  - postgres-pvc.yaml
+  - postgres-deployment.yaml
+  - postgres-service.yaml
+  - orchestrator-deployment.yaml
+  - orchestrator-service.yaml
   - api-deployment.yaml
   - api-service.yaml

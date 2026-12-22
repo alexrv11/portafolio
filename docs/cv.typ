@@ -82,10 +82,12 @@
     - Started with an ethers.js MVP for Ethereum payments, then migrated to Fireblocks when we needed multi-currency support and proper key management.
     - Set up DataDog with SLOs and alerting across payment and game services.
     - Built real-time WebSocket features in React (chats, notifications, dashboards) and integrated REST APIs with React Query + server-side pagination.
-    - Migrated legacy JS codebase to TypeScript with Drizzle ORM. Integrated third-party game providers, built payment pipelines in Go, and added KYC workflows.
+    - Migrated legacy JS codebase to TypeScript and improve the code validation workflow.
+    - Integrated third-party game providers, built payment pipelines in Go, and added KYC workflows.
     - Right-sized Kubernetes resource requests/limits and tuned autoscaling — cut cloud costs ~30%.
     - Built a WebSocket infrastructure in Go + Redis Cluster for distributed connection management and low-latency event delivery across server instances.
     - Added configurable retry strategies and failure handling to background jobs. Set up CloudWatch log retention to cut storage costs.
+    - Leveraged AI coding tools Claude Code to accelerate feature delivery, generate boilerplate, write tests, and conduct code reviews across the Go and TypeScript codebase.
   ],
 )
 
@@ -101,7 +103,7 @@
     - Stripe payment integration with webhooks (NestJS) and real-time WebSocket delivery. Handled out-of-order and duplicate webhooks so payment state stayed correct.
     - Kafka/EventBridge pipelines for service decoupling. CDC pipeline: DynamoDB writes streamed into OpenSearch for full-text search.
     - Built an internal back-office app in React for managing provider configs and auditing change history on loan offers.
-    - Contract compliance pipeline with Textract — extracted and validated loan data against US state lending regulations. Replaced a manual review process.
+    - AI-driven contract compliance pipeline with AWS Textract — extracted, normalised, and validated loan data against US state lending regulations. Replaced a manual review process, significantly reducing turnaround time.
     - PostgreSQL schema design and query tuning for origination and payment data. Indexing, EXPLAIN analysis, partitioning high-growth tables.
   ],
 )

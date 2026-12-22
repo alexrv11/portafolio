@@ -41,6 +41,9 @@ spec:
               port: 11434
             initialDelaySeconds: 10
             periodSeconds: 30
+          env:
+            - name: OLLAMA_KEEP_ALIVE
+              value: "24h"
       volumes:
         - name: ollama-data
           persistentVolumeClaim:
